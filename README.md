@@ -1,4 +1,4 @@
-## ASHIK BASHA (26018692)
+## ASHIK BASHA A (26018692)
 # 1. Classes and Objects in Python: Calculate the Area of a Circle
 
 ## 🎯 Aim
